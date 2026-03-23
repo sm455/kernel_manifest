@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote  name="dib12" fetch="https://github.com/sm455" />
+
+  <remove-project name="kernel/build" />
+  <remove-project name="kernel/common" />
+
+  <project path="build/kernel" name="kernel/build">
+    <linkfile src="kleaf/bazel.sh" dest="tools/bazel" />
+    <linkfile src="build_test.sh" dest="build/build_test.sh" />
+    <linkfile src="config.sh" dest="build/config.sh" />
+  </project>
+
+  <project remote="dib12" name="kernel-build-bazel_mgk_rules" path="build/bazel_mgk_rules" revision="lineage-22.2">
+    <linkfile src="BUILD.bazel" dest="BUILD" />
+    <linkfile src="kleaf/bazel.WORKSPACE" dest="WORKSPACE" />
+  </project>
+
+  <project remote="dib12" name="android_kernel_6.1_nothing_mt6878" path="kernel-6.1" revision="mt6878/Galaga/16b">
+    <linkfile src="build.config.constants" dest="build.config.constants" />
+  </project>
+  <project remote="dib12" name="android_kernel_device_modules_6.1_nothing_mt6878" path="kernel_device_modules-6.1" revision="mt6878/Galaga/16b">
+    <linkfile src="build.config.galaga" dest="build.config" />
+  </project>
+  <project remote="dib12" name="android_kernel_modules_nothing_mt6878" path="vendor/mediatek/kernel_modules" revision="mt6878/Galaga/16b"/>
+</manifest>
