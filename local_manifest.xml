@@ -22,5 +22,5 @@
   <project remote="dib12" name="android_kernel_device_modules_6.1_nothing_mt6878" path="kernel_device_modules-6.1" revision="mt6878/Galaga/16b">
     <linkfile src="build.config.mtk_kernel_device_modules" dest="build.config" />
   </project>
-  <project remote="dib12" name="android_kernel_modules_nothing_mt6878" path="vendor/mediatek/kernel_modules" revision="mt6878/Galaga/16b"/>
+  <project remote="dib12" name="android_kernel_modules_nothing_mt6878" path="vendor/mediatek/kernel_modules" revision="lineage-23.2"/>
 </manifest>
